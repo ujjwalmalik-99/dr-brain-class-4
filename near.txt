@@ -1,0 +1,672 @@
+# word: other words that mean nearly the same. They are never wrong answers for each other.
+abandon: collapse, quit
+ability: power
+absent: disappear, remove, vanish
+absorb: combine, interest, receive, steep
+accidentally: blame, confess, correct, crime, fault, guilt, guilty
+accurate: correct, faithful
+achieve: average, manage, succeed
+achievement: conquer, overcome, succeed, success
+action: activity, challenge, complete, effect, finish, fulfil, perform
+activity: action
+actor: worker
+additional: awful, continent, countless, enough, excellent, extreme, genius, heap, huge, multiple, numerous, plentiful, prefer, quite, seldom, severe, splendid, terrible, vast
+admire: envy
+admit: allow, confess, contain, declare, include, permit, provide
+adopt: compose, embrace, select
+advance: advise, approach, beforehand, edge, gentle, improve, improvement, lead, loan, prefer, rise, suggest, support
+advantage: prefer, reward
+adventure: attempt, essay, risk
+advise: advance, consult, declare, discuss, inform, state, suggest
+agreement: arrangement
+aim: calculate, cause, goal, purpose
+alas: unfortunately
+alert: awake, energetic
+alley: chimney, corridor, entrance, exit, guide, highway, orbit, pavement
+allow: admit, approve, calculate, digest, figure, include, permission, permit, provide, support, surrender, trust
+altogether: complete, completely, entire, fulfil, total
+amazing: awful
+ambition: bulky, cathedral, desire, enlarge, enormous, fortress, huge, immense, stadium, vast, widespread
+amount: average, quantity, total
+amuse: entertain
+ancestry: origin
+angrily: annoy, furious
+annoy: angrily, bother, furious
+antique: gem, precious, purchase, valuable, wealthy, worth, worthless
+anxiety: anxious, eager, worry
+anxious: anxiety, eager, nervous, worry
+apart: aside
+apologize: support
+appetite: choice, curiosity, desire, prefer, wish
+applaud: motion
+apply: cover, employ, enjoy, exercise, practice, share
+approach: advance
+approve: allow, permission, permit, support, surrender
+arch: superior, wicked
+area: orbit, region
+argument: discuss
+arrange: bundle, compose, heap, settle
+arrangement: agreement
+arrive: succeed
+artificial: betray, dishonest, dishonesty
+aside: apart
+asleep: drowsy
+assist: attend, care, protect, support
+attach: connect, hinge, introduce, label, saddle
+attempt: adventure, essay, risk, struggle
+attend: assist, care, minister
+attract: capture, entrance, force
+attractive: charming, grand, handsome, magnificent, splendid
+author: compose
+available: visible
+average: achieve, amount, calculate, common, figure, normal, total
+avoid: cancel, prevent
+awake: alert
+award: certificate, honour, present, reward
+awful: additional, amazing, continent, countless, enough, excellent, extreme, genius, heap, huge, inferior, multiple, numerous, painful, plentiful, prefer, quite, rubbish, seldom, severe, sewage, splendid, terrible, vast
+bait: tease
+balance: calculate, cancel, correct
+ban: deny, refuse, reject
+battle: boast, invade, struggle
+beam: express, ray, satellite
+beast: creature, deadly, fierce, frightened, horrible, nervous, scared, terrible
+beforehand: advance
+beg: insist
+behave: pretend
+belief: opinion
+benefit: profit
+betray: artificial, disappoint, dishonest, dishonesty, fool, inform, reveal, wander
+birth: deliver, expect, produce
+blame: accidentally, confess, correct, crime, criticize, fault, guilt, guilty
+bloom: blossom
+blossom: bloom
+blunt: damp, dull
+boast: battle, humble, invade, pride
+bold: bravely, fearless, steep
+bolt: flee
+boring: dull
+bother: annoy, confuse, trouble
+bravely: bold, fearless
+breed: cause, cover, hatch, produce
+bulky: ambition, cathedral, enlarge, enormous, fortress, huge, immense, stadium, vast, widespread
+bunch: bundle, flock, gang
+bundle: arrange, bunch
+burden: command, effect, require, saddle
+bury: conceal
+calculate: aim, allow, average, balance, depend, divide, figure, fraction, guess, predict, subtract, trust
+calm: comfort, compose, gentle, silent
+cancel: avoid, balance, declare, erase, natural, remove
+capable: confident
+capital: superior
+captain: lead
+capture: attract, conquer, entrance
+care: assist, attend, command, control, desire, manage, wish, worry
+castle: emperor, fortress, kingdom, mayor, monitor, politician, ruler
+cathedral: ambition, bulky, enlarge, enormous, fortress, huge, immense, stadium, vast, widespread
+cause: aim, breed, decide, effect, force, goal, inspire, lead, persuade, purpose
+cemetery: graveyard
+ceremony: fashion, legal, manner, method, recipe, rule, tradition
+certificate: award, present
+challenge: action
+character: quality
+charming: attractive, grand, handsome, magnificent, splendid
+chimney: alley, corridor, entrance, exit, guide, highway, orbit, pavement
+chirp: peep
+choice: appetite, curiosity, desire, option, prefer, quality, select, superior, wish
+circular: global
+civilization: culture
+cloth: fabric
+cloudy: damp, dull, humidity, mist, moist, muddy
+clumsy: fool, stupid
+collapse: abandon, crack
+combine: absorb, trust, unite
+comfort: calm
+command: burden, care, control, demand, general, guide, instruct, instruction, manage, require, rule, saddle
+comment: criticize, observe
+common: average, familiar, frequent, general, inferior, public
+communicate: deliver, express, greet, inform, inquire, motion, share
+companion: familiar, friendship
+compare: comparison, consider, examine
+comparison: compare
+complain: grumble, plain
+complaint: ill
+complete: action, altogether, entire, finish, fulfil, perfect, pure, total
+completely: altogether
+complicated: difficulty, hardly, overcome, problem, trouble
+compose: adopt, arrange, author, calm, instrument, publish
+conceal: bury, cover, harbour, mist
+conclude: effect, finish, gather, result, settle
+condition: discipline, improve, instruct, prepare, provide
+confess: accidentally, admit, blame, correct, crime, fault, guilt, guilty
+confidence: convince, expect, faith, trust
+confident: capable
+confuse: bother, muddy
+congratulate: pride, wish
+connect: attach, introduce, unite
+conquer: achievement, capture, contain, control, overcome, succeed, success
+consider: compare, discuss, examine, expect, include, receive, treasure, view, weigh
+construct: describe, furniture, indoors, mansion
+consult: advise, discuss, inquire
+contain: admit, conquer, control, damp, deny, include, limit
+content: enjoy, enjoyable, fun, glad, happily, happiness, limit, pleasure, satisfaction, satisfy
+continent: additional, awful, countless, enough, excellent, extreme, genius, heap, huge, multiple, numerous, plentiful, prefer, quite, seldom, severe, splendid, terrible, vast
+control: care, command, conquer, contain, cover, damp, deny, essay, examine, guide, limit, manage, prove, rule, submarine, tease
+convince: confidence, expect, faith, persuade, trust
+cooperate: cooperation, support, volunteer
+cooperation: cooperate, support, volunteer
+correct: accidentally, accurate, balance, blame, confess, cover, crime, decline, discipline, fault, guilt, guilty, punish, temper, tune
+corridor: alley, chimney, entrance, exit, guide, highway, orbit, pavement
+cost: demand, require
+costume: garment, provide, supply
+countless: additional, awful, continent, enough, excellent, extreme, genius, heap, huge, infinite, multiple, numerous, plentiful, prefer, quite, seldom, severe, splendid, terrible, vast
+cover: apply, breed, conceal, control, correct, discuss, drown, embrace, fulfil, garment, hatch, include, inform, mist, protect, recover, robe, satisfy, spread, steel, surround
+crack: collapse, fracture, recite, superior
+creation: existence, introduction
+creature: beast
+crime: accidentally, blame, confess, correct, fault, guilt, guilty
+criticize: blame, comment
+cruelty: harsh, wicked
+crumb: fragment, remove
+crush: fragment, humble, overcome, reduce, stamp, whip
+culture: civilization, finish, polish
+curiosity: appetite, choice, desire, prefer, wish
+curious: strange
+damp: blunt, cloudy, contain, control, dull, humidity, mist, moist
+danger: disaster, risk
+deadly: beast, fierce, frightened, horrible, nervous, scared, terrible
+decide: cause, purpose, rule, select, settle
+deck: ornament
+declare: admit, advise, cancel, difficulty, express, insist, label, predict, recite, saint, state, suggest
+decline: correct, decrease, refuse, reject
+decrease: decline, limit, lower, reduce, shrink, vanish
+delay: postpone
+deliver: birth, communicate, expect, fetch, present, produce, rescue, surrender
+demand: command, cost, expect, instruct, instruction, require
+dense: dull, stupid
+dentist: medical, treatment
+deny: ban, contain, control, refuse, reject
+departure: exit
+depend: calculate, trust
+describe: construct, inform
+desire: ambition, appetite, care, choice, curiosity, envy, prefer, trust, wish
+despair: gloomy, grief, miserable, mourn, painful, sadness, trouble
+destination: finish, goal
+destroy: explode, extinguish, fracture, overcome
+difficulty: complicated, declare, express, hardly, insist, overcome, predict, problem, recite, trouble
+digest: allow, permit, reduce, support
+direction: instruction
+disappear: absent, fade, finish, remove, vanish
+disappoint: betray
+disaster: danger, risk
+discipline: condition, correct, prepare, punish
+discovery: search
+discuss: advise, argument, consider, consult, cover, lead
+dishonest: artificial, betray, dishonesty
+dishonesty: artificial, betray, dishonest
+disturb: trouble
+divide: calculate, figure, fraction, joint, reduce
+document: support
+domestic: internal, native
+drizzle: sprinkle
+drown: cover, exit, extinguish
+drowsy: asleep
+dull: blunt, boring, cloudy, damp, dense, stupid
+eager: anxiety, anxious, worry
+earn: profit
+echo: recite
+edge: advance, march, provide, supply
+educate: improve, instruct, polish, prepare
+education: instruction
+effect: action, burden, cause, conclude, event, force, fulfil, result
+elect: select
+embrace: adopt, cover, include
+emperor: castle, kingdom, mayor, monitor, politician, ruler
+employ: apply, employment, enjoy, exercise, practice, share
+employee: slave
+employment: employ, exercise
+energetic: alert, physical
+enjoy: apply, content, employ, enjoyable, fun, glad, happily, happiness, pleasure, satisfaction, satisfy
+enjoyable: content, enjoy, fun, glad, happily, happiness, pleasant, pleasure, satisfaction, satisfy
+enlarge: ambition, bulky, cathedral, enormous, expand, fortress, huge, immense, stadium, vast, widespread
+enormous: ambition, bulky, cathedral, enlarge, fortress, huge, immense, stadium, vast, widespread
+enough: additional, awful, continent, countless, excellent, extreme, genius, heap, huge, multiple, numerous, plentiful, prefer, quite, seldom, severe, splendid, terrible, vast
+entertain: amuse, harbour
+entire: altogether, complete, fulfil, total
+entrance: alley, attract, capture, chimney, corridor, entry, exit, guide, highway, orbit, pavement
+entry: entrance, introduction
+envy: admire, desire
+erase: cancel
+essay: adventure, attempt, control, examine, prove, risk, struggle
+essential: importance, necessary, necessity, special
+event: effect, result
+evidence: inform, prove
+examine: compare, consider, control, essay, inquire, inspect, prove, search, view
+example: exercise
+excellent: additional, awful, continent, countless, enough, extreme, genius, heap, huge, multiple, numerous, plentiful, prefer, quite, seldom, severe, splendid, superior, terrible, vast
+except: extinguish
+excited: nervous
+exercise: apply, employ, employment, example, practice
+exist: flow, obtain, survive, threaten
+existence: creation
+exit: alley, chimney, corridor, departure, drown, entrance, guide, highway, orbit, pavement
+expand: enlarge
+expect: birth, confidence, consider, convince, deliver, demand, faith, guess, require, trust, view
+explode: destroy
+explore: search
+explosive: sudden
+express: beam, communicate, declare, difficulty, insist, predict, recite, state, suggest, vote, wish
+external: foreign
+extinguish: destroy, drown, except, stamp
+extreme: additional, awful, continent, countless, enough, excellent, genius, heap, huge, multiple, numerous, plentiful, prefer, quite, seldom, severe, splendid, terrible, vast
+fable: fiction
+fabric: cloth
+fade: disappear, slice, vanish
+faint: ill
+faith: confidence, convince, expect, religion, trust
+faithful: accurate, firm, genuine, honestly, loyalty, real, truthful
+fame: honour
+familiar: common, companion
+fashion: ceremony, legal, manner, method, recipe, rule, tradition
+fate: fortunate, fortunately
+fault: accidentally, blame, confess, correct, crime, fracture, guilt, guilty
+fearless: bold, bravely
+feast: spread
+fee: present
+fetch: deliver
+fiction: fable
+fierce: beast, deadly, frightened, furious, horrible, nervous, scared, terrible
+figure: allow, average, calculate, divide, fraction, guess, subtract
+final: finish, infinite
+fine: pure
+finish: action, complete, conclude, culture, destination, disappear, final, fulfil, goal, infinite, polish, vanish
+firm: faithful, solid, stable
+flavour: season
+flee: bolt
+flock: bunch, gather, heap, troop
+flow: exist, tide
+fool: betray, clumsy, stupid
+force: attract, cause, effect, insist, loudly, power, powerful, pressure, strength, stretch, violence
+foreign: external, strange
+fortress: ambition, bulky, castle, cathedral, enlarge, enormous, huge, immense, stadium, vast, widespread
+fortunate: fate, fortunately
+fortunately: fate, fortunate
+fraction: calculate, divide, figure
+fracture: crack, destroy, fault
+fragment: crumb, crush
+frequent: common, regular, support
+friendly: social
+friendship: companion
+frightened: beast, deadly, fierce, horrible, nervous, scared, terrible
+frown: lower
+fulfil: action, altogether, complete, cover, effect, entire, finish, perform, provide, satisfy, supply, total
+fun: content, enjoy, enjoyable, glad, happily, happiness, pleasure, satisfaction, satisfy
+furious: angrily, annoy, fierce
+furniture: construct, indoors, mansion
+gang: bunch
+garment: costume, cover, robe
+gather: conclude, flock, search
+gaze: observe, peep, suspect
+gem: antique, precious, purchase, treasure, valuable, wealthy, worth, worthless
+general: command, common, widespread
+generation: multiplication
+generosity: generous, kindness, merciful, sympathy
+generous: generosity, handsome, kindness, merciful, sympathy
+genius: additional, awful, continent, countless, enough, excellent, extreme, heap, huge, mature, multiple, numerous, philosopher, plentiful, prefer, quite, scholar, seldom, sensible, severe, splendid, terrible, vast, wisdom
+gentle: advance, calm, gradual, mild
+genuine: faithful, honestly, loyalty, real, sincere, truthful
+glad: content, enjoy, enjoyable, fun, grateful, happily, happiness, pleasure, satisfaction, satisfy, thankful
+global: circular
+gloomy: despair, grief, miserable, mourn, painful, sadness, trouble
+goal: aim, cause, destination, finish, purpose
+grab: obtain, prison, prisoner
+gradual: gentle, gradually, idle, laziness
+gradually: gradual, idle, laziness
+grand: attractive, charming, handsome, magnificent, splendid
+grateful: glad, pleasant, thankful
+graveyard: cemetery
+graze: snack
+greet: communicate, present, receive, recognize, wish
+grief: despair, gloomy, miserable, mourn, painful, sadness, trouble
+groan: sob, weep
+grumble: complain, plain
+guess: calculate, expect, figure, predict, pretend, suspect
+guide: alley, chimney, command, control, corridor, entrance, exit, highway, lead, orbit, pavement
+guilt: accidentally, blame, confess, correct, crime, fault, guilty
+guilty: accidentally, blame, confess, correct, crime, fault, guilt
+handsome: attractive, charming, generous, grand, magnificent, splendid
+happily: content, enjoy, enjoyable, fun, glad, happiness, pleasure, satisfaction, satisfy
+happiness: content, enjoy, enjoyable, fun, glad, happily, pleasure, satisfaction, satisfy
+harbour: conceal, entertain
+hardly: complicated, difficulty, overcome, problem, trouble
+harm: hurt, injury
+harmful: ill
+harsh: cruelty, wicked
+hatch: breed, cover, invent
+heal: improve
+heap: additional, arrange, awful, continent, countless, enough, excellent, extreme, flock, genius, huge, multiple, numerous, plentiful, prefer, quite, seldom, severe, splendid, terrible, vast
+hero: submarine
+highway: alley, chimney, corridor, entrance, exit, guide, orbit, pavement
+hinge: attach
+historical: real
+honestly: faithful, genuine, loyalty, real, truthful
+honour: award, fame, observe, recognize, reward
+horrible: beast, deadly, fierce, frightened, nervous, scared, terrible
+huge: additional, ambition, awful, bulky, cathedral, continent, countless, enlarge, enormous, enough, excellent, extreme, fortress, genius, heap, immense, multiple, numerous, plentiful, prefer, quite, seldom, severe, splendid, stadium, terrible, vast, widespread
+humble: boast, crush, hurt, inferior, mild, pride
+humidity: cloudy, damp, mist, moist
+humour: temper
+hurt: harm, humble, injury, insult, trouble, wounded
+ideal: perfect, saint
+idle: gradual, gradually, laziness
+ignore: neglect, reject
+ill: complaint, faint, harmful, slender
+immediately: rapid, severe, sudden, suddenly
+immense: ambition, bulky, cathedral, enlarge, enormous, fortress, huge, stadium, vast, widespread
+importance: essential, necessary, special
+improve: advance, condition, educate, heal, perfect, polish, recover
+improvement: advance
+include: admit, allow, consider, contain, cover, embrace, permit, view
+incomplete: neither
+indoors: construct, furniture, mansion
+inferior: awful, common, humble, miserable, rubbish, sewage
+infinite: countless, final, finish, space
+inform: advise, betray, communicate, cover, describe, evidence, instruct, introduce, present, prove, recite, remind, suggest, volunteer
+inherit: receive
+injury: harm, hurt
+inquire: communicate, consult, examine
+insist: beg, declare, difficulty, express, force, loudly, power, powerful, predict, recite, strength
+inspect: examine
+inspire: cause
+instruct: command, condition, demand, educate, inform, instruction, prepare, reward
+instruction: command, demand, direction, education, instruct
+instrument: compose
+insult: hurt
+interest: absorb, worry
+internal: domestic
+introduce: attach, connect, inform, present, state
+introduction: creation, entry
+invade: battle, boast
+invent: hatch
+ivory: tusk
+joint: divide, provide, supply
+kindness: generosity, generous, merciful, sympathy
+kingdom: castle, emperor, mayor, monitor, politician, ruler
+label: attach, declare, rule
+labour: struggle
+laziness: gradual, gradually, idle
+lead: advance, captain, cause, discuss, guide, perform, principal, produce, ray, result
+lean: slender, slope, trust
+legal: ceremony, fashion, manner, method, recipe, rule, tradition
+limit: contain, content, control, decrease, reduce, rule, select
+loan: advance, trust
+loudly: force, insist, power, powerful, strength
+lower: decrease, frown
+loyalty: faithful, genuine, honestly, real, truthful
+magnificent: attractive, charming, grand, handsome, splendid
+manage: achieve, care, command, control, succeed
+manner: ceremony, fashion, legal, method, recipe, rule, tradition
+mansion: construct, furniture, indoors
+march: edge, troop
+mature: genius, philosopher, scholar, sensible, wisdom
+mayor: castle, emperor, kingdom, monitor, politician, ruler
+medical: dentist, treatment
+merciful: generosity, generous, kindness, sympathy
+method: ceremony, fashion, legal, manner, recipe, rule, tradition
+mild: gentle, humble
+minister: attend
+miserable: despair, gloomy, grief, inferior, mourn, painful, sadness, trouble
+mist: cloudy, conceal, cover, damp, humidity, moist
+moist: cloudy, damp, humidity, mist
+monitor: castle, emperor, kingdom, mayor, observe, politician, ruler
+motion: applaud, communicate
+mourn: despair, gloomy, grief, miserable, observe, painful, sadness, trouble
+muddy: cloudy, confuse
+multiple: additional, awful, continent, countless, enough, excellent, extreme, genius, heap, huge, numerous, plentiful, prefer, quite, seldom, severe, splendid, terrible, vast
+multiplication: generation
+native: domestic, pure
+natural: cancel, normal, physical
+necessary: essential, importance, necessity, special
+necessity: essential, necessary
+neglect: ignore, negligence
+negligence: neglect
+neither: incomplete
+nervous: anxious, beast, deadly, excited, fierce, frightened, horrible, scared, terrible
+normal: average, natural, regular, rule
+novel: original
+numerous: additional, awful, continent, countless, enough, excellent, extreme, genius, heap, huge, multiple, plentiful, prefer, quite, seldom, severe, splendid, terrible, vast
+observe: comment, gaze, honour, monitor, mourn, peep, state, suspect
+obtain: exist, grab, receive
+obvious: plain, pure, spotless, transparent
+opinion: belief, thought, view
+oppose: struggle
+option: choice
+orbit: alley, area, chimney, corridor, entrance, exit, guide, highway, pavement
+origin: ancestry, throughout
+original: novel
+ornament: deck, surrender
+overcome: achievement, complicated, conquer, crush, destroy, difficulty, hardly, problem, succeed, success, survive, trouble
+painful: awful, despair, gloomy, grief, miserable, mourn, sadness, terrible, trouble
+pavement: alley, chimney, corridor, entrance, exit, guide, highway, orbit
+peasant: poverty
+peep: chirp, gaze, observe, suspect
+perfect: complete, ideal, improve, polish, pure
+perform: action, fulfil, lead, practice, recite
+permission: allow, approve, permit, surrender
+permit: admit, allow, approve, digest, include, permission, support, surrender, trust
+personal: physical
+persuade: cause, convince
+philosopher: genius, mature, scholar, sensible, wisdom
+physical: energetic, natural, personal
+pickpocket: rob, robber, robbery
+pierce: tusk
+plain: complain, grumble, obvious, pure, severe, simple
+planet: satellite
+pleasant: enjoyable, grateful
+pleasure: content, enjoy, enjoyable, fun, glad, happily, happiness, satisfaction, satisfy
+plentiful: additional, awful, continent, countless, enough, excellent, extreme, genius, heap, huge, multiple, numerous, prefer, quite, seldom, severe, splendid, terrible, vast
+polish: culture, educate, finish, improve, perfect
+politician: castle, emperor, kingdom, mayor, monitor, ruler
+postpone: delay
+poverty: peasant
+power: ability, force, insist, loudly, powerful, provide, strength, supply
+powerful: force, insist, loudly, power, strength
+practice: apply, employ, exercise, perform
+precious: antique, gem, purchase, valuable, wealthy, worth, worthless
+predict: calculate, declare, difficulty, express, guess, insist, pretend, recite, threaten
+prefer: additional, advance, advantage, appetite, awful, choice, continent, countless, curiosity, desire, enough, excellent, extreme, genius, heap, huge, multiple, numerous, plentiful, quite, seldom, severe, splendid, terrible, vast, wish
+prepare: condition, discipline, educate, instruct, preserve, provide
+present: award, certificate, deliver, fee, greet, inform, introduce, recognize, state, surrender
+preserve: prepare, protect
+pressure: force
+pretend: behave, guess, predict, suspect
+prevent: avoid
+pride: boast, congratulate, humble
+principal: lead
+prison: grab, prisoner
+prisoner: grab, prison
+problem: complicated, difficulty, hardly, overcome, trouble
+produce: birth, breed, deliver, lead, publish, result
+profit: benefit, earn
+protect: assist, cover, preserve, surround
+prove: control, essay, evidence, examine, inform, result, rise, support
+provide: admit, allow, condition, costume, edge, fulfil, joint, power, prepare, satisfy, supply, support
+province: state
+public: common
+publish: compose, produce
+punish: correct, discipline, revenge
+purchase: antique, gem, precious, valuable, wealthy, worth, worthless
+pure: complete, fine, native, obvious, perfect, plain, spotless
+purpose: aim, cause, decide, goal
+quail: shrink
+quality: character, choice, select, superior, timber
+quantity: amount
+quit: abandon
+quite: additional, awful, continent, countless, enough, excellent, extreme, genius, heap, huge, multiple, numerous, plentiful, prefer, seldom, severe, splendid, terrible, vast
+rapid: immediately, severe, sudden, suddenly
+ray: beam, lead
+real: faithful, genuine, historical, honestly, loyalty, serious, truthful
+reasonable: sensible
+rebel: rise
+receive: absorb, consider, greet, inherit, obtain, recognize, view
+recipe: ceremony, fashion, legal, manner, method, rule, tradition
+recite: crack, declare, difficulty, echo, express, inform, insist, perform, predict
+recognize: greet, honour, present, receive, reward, spot, treasure, wish
+recover: cover, improve
+reduce: crush, decrease, digest, divide, limit, replace, shrink, subtract
+refuse: ban, decline, deny, reject
+region: area
+regular: frequent, normal
+reject: ban, decline, deny, ignore, refuse
+religion: faith
+remind: inform
+remove: absent, cancel, crumb, disappear, tusk, vanish, weed
+replace: reduce, succeed
+reply: state
+require: burden, command, cost, demand, expect, saddle
+rescue: deliver
+result: conclude, effect, event, lead, produce, prove
+reveal: betray
+revenge: punish
+reward: advantage, award, honour, instruct, recognize
+rigid: strict
+rise: advance, prove, rebel, steam
+risk: adventure, attempt, danger, disaster, essay
+rob: pickpocket, robber, robbery
+robber: pickpocket, rob, robbery
+robbery: pickpocket, rob, robber
+robe: cover, garment
+rubbish: awful, inferior, sewage
+rule: ceremony, command, control, decide, fashion, label, legal, limit, manner, method, normal, recipe, ruler, throne, tradition
+ruler: castle, emperor, kingdom, mayor, monitor, politician, rule
+saddle: attach, burden, command, require
+sadness: despair, gloomy, grief, miserable, mourn, painful, trouble
+saint: declare, ideal
+satellite: beam, planet
+satisfaction: content, enjoy, enjoyable, fun, glad, happily, happiness, pleasure, satisfy
+satisfy: content, cover, enjoy, enjoyable, fulfil, fun, glad, happily, happiness, pleasure, provide, satisfaction, supply
+scared: beast, deadly, fierce, frightened, horrible, nervous, terrible
+scene: view
+scholar: genius, mature, philosopher, sensible, wisdom
+science: skill
+search: discovery, examine, explore, gather
+season: flavour, temper
+seldom: additional, awful, continent, countless, enough, excellent, extreme, genius, heap, huge, multiple, numerous, plentiful, prefer, quite, severe, splendid, terrible, vast
+select: adopt, choice, decide, elect, limit, quality, superior, vote
+sensible: genius, mature, philosopher, reasonable, scholar, wisdom
+serious: real, severe, sincere, solid, thoughtful
+settle: arrange, conclude, decide, struggle
+severe: additional, awful, continent, countless, enough, excellent, extreme, genius, heap, huge, immediately, multiple, numerous, plain, plentiful, prefer, quite, rapid, seldom, serious, splendid, strict, sudden, suddenly, terrible, vast, wicked
+sewage: awful, inferior, rubbish
+share: apply, communicate, employ
+shiver: tremble
+shrink: decrease, quail, reduce
+silent: calm
+simple: plain
+sincere: genuine, serious
+single: unique, unity, various
+site: situation
+situation: site, spot
+skill: science
+slave: employee
+slender: ill, lean
+slice: fade
+slope: lean
+snack: graze
+sob: groan, weep
+social: friendly
+solid: firm, serious
+space: infinite
+special: essential, importance, necessary
+spectator: witness
+splendid: additional, attractive, awful, charming, continent, countless, enough, excellent, extreme, genius, grand, handsome, heap, huge, magnificent, multiple, numerous, plentiful, prefer, quite, seldom, severe, superior, terrible, vast
+spot: recognize, situation, stain
+spotless: obvious, pure
+spread: cover, feast
+sprinkle: drizzle
+stable: firm
+stadium: ambition, bulky, cathedral, enlarge, enormous, fortress, huge, immense, vast, widespread
+stain: spot
+stamp: crush, extinguish, stump
+state: advise, declare, express, introduce, observe, present, province, reply, suggest, supply, vote
+steam: rise
+steel: cover
+steep: absorb, bold
+strange: curious, foreign, unique, unknown
+strength: force, insist, loudly, power, powerful
+stretch: force
+strict: rigid, severe
+struggle: attempt, battle, essay, labour, oppose, settle
+stump: stamp
+stupid: clumsy, dense, dull, fool
+submarine: control, hero
+subtract: calculate, figure, reduce
+succeed: achieve, achievement, arrive, conquer, manage, overcome, replace, success
+success: achievement, conquer, overcome, succeed
+sudden: explosive, immediately, rapid, severe, suddenly
+suddenly: immediately, rapid, severe, sudden
+suggest: advance, advise, declare, express, inform, state
+superior: arch, capital, choice, crack, excellent, quality, select, splendid, upper
+supply: costume, edge, fulfil, joint, power, provide, satisfy, state
+support: advance, allow, apologize, approve, assist, cooperate, cooperation, digest, document, frequent, permit, prove, provide, volunteer
+surrender: allow, approve, deliver, ornament, permission, permit, present
+surround: cover, protect
+survive: exist, overcome
+suspect: gaze, guess, observe, peep, pretend, suspicion
+suspicion: suspect
+sympathy: generosity, generous, kindness, merciful
+tease: bait, control
+temper: correct, humour, season
+terrible: additional, awful, beast, continent, countless, deadly, enough, excellent, extreme, fierce, frightened, genius, heap, horrible, huge, multiple, nervous, numerous, painful, plentiful, prefer, quite, scared, seldom, severe, splendid, vast, wicked
+thankful: glad, grateful
+thought: opinion, view
+thoughtful: serious
+threaten: exist, predict
+throne: rule
+throughout: origin
+tide: flow
+timber: quality
+total: altogether, amount, average, complete, entire, fulfil
+tradition: ceremony, fashion, legal, manner, method, recipe, rule
+transparent: obvious
+treasure: consider, gem, recognize, view
+treatment: dentist, medical
+tremble: shiver
+troop: flock, march
+trouble: bother, complicated, despair, difficulty, disturb, gloomy, grief, hardly, hurt, miserable, mourn, overcome, painful, problem, sadness, worry
+trust: allow, calculate, combine, confidence, convince, depend, desire, expect, faith, lean, loan, permit, wish
+truthful: faithful, genuine, honestly, loyalty, real
+tune: correct
+tusk: ivory, pierce, remove
+unfortunately: alas
+unique: single, strange
+unite: combine, connect
+unity: single
+unknown: strange
+upper: superior
+valuable: antique, gem, precious, purchase, wealthy, worth, worthless
+vanish: absent, decrease, disappear, fade, finish, remove
+various: single
+vast: additional, ambition, awful, bulky, cathedral, continent, countless, enlarge, enormous, enough, excellent, extreme, fortress, genius, heap, huge, immense, multiple, numerous, plentiful, prefer, quite, seldom, severe, splendid, stadium, terrible, widespread
+view: consider, examine, expect, include, opinion, receive, scene, thought, treasure
+violence: force
+visible: available
+volunteer: cooperate, cooperation, inform, support
+vomit: vomiting
+vomiting: vomit
+vote: express, select, state
+wander: betray
+wealthy: antique, gem, precious, purchase, valuable, worth, worthless
+weed: remove
+weep: groan, sob
+weigh: consider
+whip: crush
+wicked: arch, cruelty, harsh, severe, terrible
+widespread: ambition, bulky, cathedral, enlarge, enormous, fortress, general, huge, immense, stadium, vast
+wisdom: genius, mature, philosopher, scholar, sensible
+wish: appetite, care, choice, congratulate, curiosity, desire, express, greet, prefer, recognize, trust
+witness: spectator
+worker: actor
+worry: anxiety, anxious, care, eager, interest, trouble
+worth: antique, gem, precious, purchase, valuable, wealthy, worthless
+worthless: antique, gem, precious, purchase, valuable, wealthy, worth
+wounded: hurt
